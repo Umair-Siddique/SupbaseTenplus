@@ -1,0 +1,7 @@
+pandas
+google-generativeai
+groq
+streamlit
+dotenv
+langchain_community
+langchain_groq
